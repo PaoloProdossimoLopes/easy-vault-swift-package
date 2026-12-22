@@ -16,18 +16,20 @@ extension Secret: ExpressibleByStringLiteral {
 
 extension Secret: ExpressibleByBooleanLiteral {
     public init(booleanLiteral value: BooleanLiteralType) {
-        self.init(rawValue: Data([value ? 1 : 0]))
+        let kTrue: UInt8 = 1
+        let kFalse: UInt8 = 0
+        self.init(rawValue: Data([value ? kTrue : kFalse]))
     }
 }
 
 extension Secret: ExpressibleByIntegerLiteral {
     public init(integerLiteral value: IntegerLiteralType) {
-        self.init(rawValue: Data(String(value).utf8))
+        self.init(stringLiteral: String(value))
     }
 }
 
 extension Secret: ExpressibleByFloatLiteral {
     public init(floatLiteral value: FloatLiteralType) {
-        self.init(rawValue: Data(String(value).utf8))
+        self.init(stringLiteral: String(value))
     }
 }
