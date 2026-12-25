@@ -1,0 +1,34 @@
+{
+  "configurations" : [
+    {
+      "id" : "5B8499D3-D4CF-47B1-8EBB-DA3546E05EB2",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : {
+      "targets" : [
+        {
+          "containerPath" : "container:",
+          "identifier" : "EasyKeychainVault",
+          "name" : "EasyKeychainVault"
+        }
+      ]
+    },
+    "language" : "en",
+    "testExecutionOrdering" : "random"
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:",
+        "identifier" : "EasyKeychainVaultTests",
+        "name" : "EasyKeychainVaultTests"
+      }
+    }
+  ],
+  "version" : 1
+}
