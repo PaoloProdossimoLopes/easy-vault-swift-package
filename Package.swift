@@ -11,6 +11,9 @@ let swiftSettings = [
 
 let package = Package(
     name: packageName,
+    platforms: [
+        .iOS(.v15), .macOS(.v12), .tvOS(.v15), .watchOS(.v10), .visionOS(.v1)
+    ],
     products: [
         .library(
             name: packageName,
